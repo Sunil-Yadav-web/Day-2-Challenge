@@ -74,7 +74,7 @@ function vowelConsonant(input) {
     vowelConsonantOutput.innerText = `Please Enter Alphabet`
     return
   }
-    if(!/^[a-z]$/.test(input)) {
+    if(!/^[a-z]$/.test(input.toLowerCase())) {
     vowelConsonantOutput.innerText = `Please Enter a Valid Alphabet`
     return
   }
